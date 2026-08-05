@@ -166,7 +166,7 @@ Color Picker लाइव वीडियो फ़ीड कैप्चर क
 
 - **सहायता:** [lapnito.cz/color-picker/support.html](https://lapnito.cz/color-picker/support.html)
 - **ईमेल:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **अधिक ऐप्स:** [Google Play](https://play.google.com/store/apps/developer?id=lapnito+development+studio) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1588955203)
+- **अधिक ऐप्स:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1588955203)
 
 ---
 

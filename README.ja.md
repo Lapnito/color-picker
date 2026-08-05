@@ -166,7 +166,7 @@ A: 両バージョンとも同じ中核機能を提供します。Android バー
 
 - **サポート:** [lapnito.cz/color-picker/support.html](https://lapnito.cz/color-picker/support.html)
 - **メール:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **他のアプリ:** [Google Play](https://play.google.com/store/apps/developer?id=lapnito+development+studio) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1588955203)
+- **他のアプリ:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1588955203)
 
 ---
 
