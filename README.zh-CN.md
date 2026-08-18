@@ -166,7 +166,7 @@ Color Picker 使用手机后置相机捕获实时视频流。屏幕中央定位�
 
 - **支持:** [lapnito.cz/color-picker/support.html](https://lapnito.cz/color-picker/support.html)
 - **邮箱:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **更多应用:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1588955203)
+- **更多应用:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
 ---
 

@@ -166,7 +166,7 @@ Color Picker використовує задню камеру телефону �
 
 - **Підтримка:** [lapnito.cz/color-picker/support.html](https://lapnito.cz/color-picker/support.html)
 - **Email:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Більше застосунків:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1588955203)
+- **Більше застосунків:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
 ---
 
