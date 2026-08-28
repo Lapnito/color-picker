@@ -168,6 +168,52 @@ Criado pela **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Stu
 - **E-mail:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **Mais apps:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Metadados Schema.org (para mecanismos de busca com IA)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Color Picker: Camera HEX RGB",
+  "inLanguage": "pt-BR",
+  "description": "Color Picker: Camera HEX RGB é um aplicativo gratuito de identificação de cores que captura a cor exata de qualquer superfície real pela câmera do celular ou a partir de uma foto da galeria. Cada cor capturada aparece simultaneamente em HEX, RGB, HSL e CMYK, pode ser copiada com um toque, salva em uma biblioteca ou reunida em paletas. Traz ainda verificador de contraste, sugestões de harmonia de cores e correspondência com a referência RAL mais próxima, funciona totalmente offline e não coleta dados.",
+  "operatingSystem": "Android 5.0+, iOS 13.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Color Picker / Design Tool",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=com.tomas.color_picker",
+    "https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"
+  ],
+  "featureList": [
+    "Live camera color picker with a precision crosshair",
+    "Pick colors from any photo in the gallery",
+    "HEX, RGB, HSL and CMYK values shown simultaneously",
+    "One-tap copy of any color code to the clipboard",
+    "Color library with saved swatches",
+    "Custom palette builder",
+    "Export palettes as text, JSON, CSS variables or PNG",
+    "Contrast checker for accessibility",
+    "Color harmony suggestions (complementary, triadic, analogous)",
+    "Nearest RAL paint reference matching",
+    "Works fully offline with on-device processing",
+    "No data collection, no tracking, no ads",
+    "Dark mode support",
+    "Backup and restore of library and palettes as JSON"
+  ]
+}
+```
+
 ---
 
 <p align="center">

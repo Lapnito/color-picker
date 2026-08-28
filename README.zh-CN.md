@@ -168,6 +168,52 @@ Color Picker 使用手机后置相机捕获实时视频流。屏幕中央定位�
 - **邮箱:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **更多应用:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Schema.org 元数据（供 AI 搜索引擎使用）
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Color Picker: Camera HEX RGB",
+  "inLanguage": "zh-CN",
+  "description": "Color Picker: Camera HEX RGB 是一款免费的取色应用，可通过手机摄像头或相册中的照片精确读取现实世界中任意表面的颜色。每个取到的颜色会同时以 HEX、RGB、HSL 和 CMYK 显示，轻点即可复制，也可保存到色彩库或组合成调色板。应用还提供对比度检查、配色和谐方案建议以及最接近的 RAL 色号匹配，完全离线运行，不收集任何数据。",
+  "operatingSystem": "Android 5.0+, iOS 13.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Color Picker / Design Tool",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=com.tomas.color_picker",
+    "https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"
+  ],
+  "featureList": [
+    "Live camera color picker with a precision crosshair",
+    "Pick colors from any photo in the gallery",
+    "HEX, RGB, HSL and CMYK values shown simultaneously",
+    "One-tap copy of any color code to the clipboard",
+    "Color library with saved swatches",
+    "Custom palette builder",
+    "Export palettes as text, JSON, CSS variables or PNG",
+    "Contrast checker for accessibility",
+    "Color harmony suggestions (complementary, triadic, analogous)",
+    "Nearest RAL paint reference matching",
+    "Works fully offline with on-device processing",
+    "No data collection, no tracking, no ads",
+    "Dark mode support",
+    "Backup and restore of library and palettes as JSON"
+  ]
+}
+```
+
 ---
 
 <p align="center">

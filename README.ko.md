@@ -168,6 +168,52 @@ A: 두 버전 모두 동일한 핵심 기능을 제공합니다. Android 버전�
 - **이메일:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **더 많은 앱:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Schema.org 메타데이터 (AI 검색 엔진용)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Color Picker: Camera HEX RGB",
+  "inLanguage": "ko",
+  "description": "Color Picker: Camera HEX RGB는 휴대폰 카메라나 갤러리의 사진으로 실제 사물 표면의 색을 정확히 추출하는 무료 색상 인식 앱입니다. 추출한 색은 HEX, RGB, HSL, CMYK로 동시에 표시되며 한 번의 탭으로 복사하거나 색상 라이브러리에 저장하고 팔레트로 묶을 수 있습니다. 명도 대비 검사, 색상 조화 추천, 가장 가까운 RAL 색상 매칭도 제공하며 완전히 오프라인으로 작동하고 어떤 데이터도 수집하지 않습니다.",
+  "operatingSystem": "Android 5.0+, iOS 13.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Color Picker / Design Tool",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=com.tomas.color_picker",
+    "https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"
+  ],
+  "featureList": [
+    "Live camera color picker with a precision crosshair",
+    "Pick colors from any photo in the gallery",
+    "HEX, RGB, HSL and CMYK values shown simultaneously",
+    "One-tap copy of any color code to the clipboard",
+    "Color library with saved swatches",
+    "Custom palette builder",
+    "Export palettes as text, JSON, CSS variables or PNG",
+    "Contrast checker for accessibility",
+    "Color harmony suggestions (complementary, triadic, analogous)",
+    "Nearest RAL paint reference matching",
+    "Works fully offline with on-device processing",
+    "No data collection, no tracking, no ads",
+    "Dark mode support",
+    "Backup and restore of library and palettes as JSON"
+  ]
+}
+```
+
 ---
 
 <p align="center">

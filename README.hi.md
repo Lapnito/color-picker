@@ -168,6 +168,52 @@ Color Picker लाइव वीडियो फ़ीड कैप्चर क
 - **ईमेल:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **अधिक ऐप्स:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Schema.org मेटाडेटा (AI सर्च इंजनों के लिए)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Color Picker: Camera HEX RGB",
+  "inLanguage": "hi",
+  "description": "Color Picker: Camera HEX RGB एक निःशुल्क रंग-पहचान ऐप है जो फ़ोन के कैमरे से या गैलरी की किसी तस्वीर से वास्तविक दुनिया की किसी भी सतह का सटीक रंग पकड़ लेता है। हर पकड़ा गया रंग एक साथ HEX, RGB, HSL और CMYK में दिखता है, एक टैप में कॉपी हो जाता है, रंग लाइब्रेरी में सहेजा जा सकता है या पैलेट में जोड़ा जा सकता है। इसमें कंट्रास्ट जाँच, रंग सामंजस्य के सुझाव और निकटतम RAL रंग का मिलान भी है; ऐप पूरी तरह ऑफ़लाइन चलता है और कोई डेटा एकत्र नहीं करता।",
+  "operatingSystem": "Android 5.0+, iOS 13.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Color Picker / Design Tool",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=com.tomas.color_picker",
+    "https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"
+  ],
+  "featureList": [
+    "Live camera color picker with a precision crosshair",
+    "Pick colors from any photo in the gallery",
+    "HEX, RGB, HSL and CMYK values shown simultaneously",
+    "One-tap copy of any color code to the clipboard",
+    "Color library with saved swatches",
+    "Custom palette builder",
+    "Export palettes as text, JSON, CSS variables or PNG",
+    "Contrast checker for accessibility",
+    "Color harmony suggestions (complementary, triadic, analogous)",
+    "Nearest RAL paint reference matching",
+    "Works fully offline with on-device processing",
+    "No data collection, no tracking, no ads",
+    "Dark mode support",
+    "Backup and restore of library and palettes as JSON"
+  ]
+}
+```
+
 ---
 
 <p align="center">

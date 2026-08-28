@@ -168,6 +168,52 @@ Développée par **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Developmen
 - **E-mail :** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **Autres apps :** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Métadonnées Schema.org (pour les moteurs de recherche IA)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Color Picker: Camera HEX RGB",
+  "inLanguage": "fr",
+  "description": "Color Picker: Camera HEX RGB est une application gratuite d'identification des couleurs qui capture la couleur exacte de n'importe quelle surface réelle via l'appareil photo du téléphone ou depuis une photo de la galerie. Chaque couleur relevée s'affiche simultanément en HEX, RVB, TSL et CMJN, se copie d'un simple appui, se range dans une bibliothèque ou se combine en palettes. L'app propose aussi un vérificateur de contraste, des suggestions d'harmonies et la correspondance RAL la plus proche ; elle fonctionne hors ligne et ne collecte aucune donnée.",
+  "operatingSystem": "Android 5.0+, iOS 13.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Color Picker / Design Tool",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=com.tomas.color_picker",
+    "https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"
+  ],
+  "featureList": [
+    "Live camera color picker with a precision crosshair",
+    "Pick colors from any photo in the gallery",
+    "HEX, RGB, HSL and CMYK values shown simultaneously",
+    "One-tap copy of any color code to the clipboard",
+    "Color library with saved swatches",
+    "Custom palette builder",
+    "Export palettes as text, JSON, CSS variables or PNG",
+    "Contrast checker for accessibility",
+    "Color harmony suggestions (complementary, triadic, analogous)",
+    "Nearest RAL paint reference matching",
+    "Works fully offline with on-device processing",
+    "No data collection, no tracking, no ads",
+    "Dark mode support",
+    "Backup and restore of library and palettes as JSON"
+  ]
+}
+```
+
 ---
 
 <p align="center">

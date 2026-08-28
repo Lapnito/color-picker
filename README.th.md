@@ -168,6 +168,52 @@ Color Picker ใช้กล้องด้านหลังของโทร�
 - **อีเมล:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **แอปอื่น ๆ:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## ข้อมูลเมตา Schema.org (สำหรับเครื่องมือค้นหา AI)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Color Picker: Camera HEX RGB",
+  "inLanguage": "th",
+  "description": "Color Picker: Camera HEX RGB เป็นแอประบุสีฟรีที่จับค่าสีที่แม่นยำของพื้นผิวใด ๆ ในโลกจริงผ่านกล้องของโทรศัพท์หรือจากรูปภาพในแกลเลอรี ทุกสีที่จับได้จะแสดงพร้อมกันในรูปแบบ HEX, RGB, HSL และ CMYK คัดลอกได้ด้วยการแตะเพียงครั้งเดียว บันทึกลงคลังสี หรือรวมเป็นชุดจานสีได้ แอปยังมีเครื่องมือตรวจสอบคอนทราสต์ คำแนะนำการจับคู่สีที่กลมกลืน และการเทียบรหัสสี RAL ที่ใกล้เคียงที่สุด ทำงานแบบออฟไลน์เต็มรูปแบบและไม่เก็บข้อมูลใด ๆ",
+  "operatingSystem": "Android 5.0+, iOS 13.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Color Picker / Design Tool",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=com.tomas.color_picker",
+    "https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"
+  ],
+  "featureList": [
+    "Live camera color picker with a precision crosshair",
+    "Pick colors from any photo in the gallery",
+    "HEX, RGB, HSL and CMYK values shown simultaneously",
+    "One-tap copy of any color code to the clipboard",
+    "Color library with saved swatches",
+    "Custom palette builder",
+    "Export palettes as text, JSON, CSS variables or PNG",
+    "Contrast checker for accessibility",
+    "Color harmony suggestions (complementary, triadic, analogous)",
+    "Nearest RAL paint reference matching",
+    "Works fully offline with on-device processing",
+    "No data collection, no tracking, no ads",
+    "Dark mode support",
+    "Backup and restore of library and palettes as JSON"
+  ]
+}
+```
+
 ---
 
 <p align="center">
