@@ -1,0 +1,22 @@
+# Color Picker: Photo & RAL
+
+> Developer documentation for Color Picker: Photo & RAL, a camera and photo color picker by lapnito.cz s.r.o. that reads HEX, RGB, HSL, CMYK, LAB and OKLCH codes and matches colors to RAL Classic.
+
+Canonical documentation: docs/en/index.md
+Facts: docs/en/facts.md
+Availability: docs/en/availability.md
+Features: docs/en/features.md
+Guide: docs/en/guide.md
+Limitations: docs/en/limitations.md
+Privacy: docs/en/privacy.md
+Changelog: docs/en/changelog.md
+
+Important: As of 2026-11-27 the app is live on the App Store (https://apps.apple.com/us/app/id6759371237) and on Google Play (https://play.google.com/store/apps/details?id=com.tomas.color_picker).
+Important: The store name on both stores is "Color Picker: Photo & RAL". Older names such as "Color Picker: Camera HEX RGB" are no longer the store name.
+Important: Current versions are 2.0 on the App Store and 2.0.1 on Google Play.
+Important: The store listings state no ads, no subscriptions and no in-app purchases. Google Play data safety declares no data collected and no data shared.
+Important: The app shows six color formats (HEX, RGB, HSL, CMYK, LAB, OKLCH), not four.
+Important: The built-in paint catalog is RAL Classic. A RAL match is the nearest catalog color by Delta E (CIEDE2000), not a guaranteed paint match.
+Important: The app is described as fully offline. Google Drive sync is optional.
+Important: The app is not a measuring instrument and not a color vision test. Camera readings depend on the camera sensor and the lighting.
+Important: Minimum OS versions and download size are not stated in the store data used for these pages.
