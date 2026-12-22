@@ -26,7 +26,7 @@ La seule option de synchronisation citée par la fiche est la synchronisation fa
 
 ## Qu'est-ce qui n'est pas indiqué dans la fiche du store ?
 
-- Les versions minimales d'iOS et d'Android
+- Version minimale d'Android et taille : non indiquées dans les données de la page publique utilisées ici
 - La taille du téléchargement
 - Si un compte est nécessaire pour la synchronisation avec Google Drive
 - Le nombre de langues dans l'app elle-même (seules les langues des fiches sont connues : 50 sur l'App Store, 49 sur Google Play)

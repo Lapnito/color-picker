@@ -16,7 +16,7 @@ Color Picker: Photo & RAL je nástroj na snímání barev z fotoaparátu a fotek
 | Aktuální verze, App Store | 2.0 | Stránka v App Store |
 | Aktuální verze, Google Play | 2.0.1 (produkční vydání "2.0.1 (3)") | Stránka na Google Play |
 | Poslední aktualizace, Google Play | "Aug 6, 2026" (6. srpna 2026) | Veřejná stránka Google Play |
-| Minimální systém | Na stránce v obchodě neuvedeno | Stránka v App Store, veřejná stránka Google Play |
+| Minimální systém | iOS 13.0+ | Stránka v App Store, veřejná stránka Google Play |
 | Velikost ke stažení | Na stránce v obchodě neuvedeno | Veřejná stránka Google Play |
 | Nákupy v aplikaci | Žádné | Stránka v App Store, veřejná stránka Google Play |
 | Předplatné | Žádné ("No subscriptions", bez předplatného) | Stránka v App Store, stránka na Google Play |
@@ -34,6 +34,6 @@ Color Picker: Photo & RAL je nástroj na snímání barev z fotoaparátu a fotek
 
 ## Která fakta v datech z obchodů chybí?
 
-Data z obchodů použitá pro tuto stránku neuvádějí minimální verzi Androidu ani iOS, velikost ke stažení ani částku ceny. Uvádějí, že aplikace nemá nákupy v aplikaci, předplatné ani reklamy.
+Minimální verze Androidu a velikost: v použitých datech z veřejné stránky neuvedeny. Uvádějí, že aplikace nemá nákupy v aplikaci, předplatné ani reklamy.
 
 Ověřeno podle obchodů 2026-11-27.

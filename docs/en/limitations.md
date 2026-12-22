@@ -26,7 +26,7 @@ The only sync option the listing names is optional Google Drive sync. Backups ar
 
 ## What is not stated in the store listing?
 
-- Minimum iOS and Android versions
+- Minimum Android version and size: not stated in the public page data used here
 - Download size
 - Whether an account is needed for Google Drive sync
 - The number of languages inside the app (only store listing languages are known: 50 on the App Store, 49 on Google Play)

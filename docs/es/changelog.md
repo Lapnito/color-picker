@@ -18,11 +18,27 @@ La versión 2.0 es la versión actual de Color Picker: Photo & RAL en el App Sto
 
 El texto de novedades de la tienda solo está disponible aquí en parte. El texto exportado se corta en mitad del segundo punto (habla de una captura precisa con la cámara, con muestreo por zonas, estabilización e indicador de fiabilidad, congelar la imagen, bloquear un color y calibrar el balance de blancos):
 
-> What's new in Version 2.0:
+> Novedades de la versión 2.0:
 >
-> Precise camera capture with area-sampling, stabilization, and a confidence indicator. Freeze the frame, lock a color, and calibrate white balance.
+> - Captura de cámara más precisa: muestreo por zona, estabilización, indicador de confianza, congelado de imagen, bloqueo de color y balance de blancos.
 >
-> Smarter photo pickin (texto cortado en la exportación)
+> - Mejor selección desde fotos: radio de muestreo ajustable, extracción de tonos dominantes sin conexión y puntos manuales.
+>
+> - Nuevo motor de color: LAB, OKLCH, CMYK, contraste, Delta E, simulación de daltonismo y más de 10 modos de armonía.
+>
+> - Biblioteca rediseñada con Color Studio: búsqueda, filtros por proyecto y etiquetas, orden y edición de metadatos.
+>
+> - Paletas con roles, arrastrar y soltar, historial de versiones, puntuación WCAG por pares e informe de salud.
+>
+> - Visualizador sin conexión: interfaces, paneles, interiores, moodboard y pintado con máscara sobre fotos reales, con exportación PNG.
+>
+> - Catálogos: RAL Classic, catálogos propios e importación desde JSON y CSV.
+>
+> - Exportaciones profesionales: CSS, SCSS, Design Tokens, Tailwind, SVG, PDF, Adobe ASE/ACO, Apple CLR y ZIP de design system.
+>
+> - Copia de seguridad V2: instantáneas cifradas, vista previa antes de restaurar y Google Drive opcional.
+>
+> - 71 correcciones técnicas y mejor estabilidad y tema claro.
 
 El texto promocional de la 2.0 dice: "The all-new Color Picker V2: a pro color studio in your pocket. Match paint from a photo, check WCAG contrast, build palettes, and export design tokens. No ads." (el nuevo Color Picker V2: un estudio de color profesional en el bolsillo; encuentra la pintura a partir de una foto, comprueba el contraste WCAG, crea paletas y exporta design tokens; sin anuncios).
 

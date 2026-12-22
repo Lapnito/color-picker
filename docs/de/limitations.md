@@ -26,7 +26,7 @@ Die einzige Synchronisierung, die der Store-Eintrag nennt, ist die optionale Syn
 
 ## Was steht nicht im Store-Eintrag?
 
-- Die Mindestversionen von iOS und Android
+- Android-Mindestversion und Größe: in den hier genutzten Daten der öffentlichen Seite nicht angegeben
 - Die Downloadgröße
 - Ob für die Synchronisierung mit Google Drive ein Konto nötig ist
 - Die Zahl der Sprachen in der App selbst (bekannt sind nur die Sprachen der Store-Einträge: 50 im App Store, 49 bei Google Play)

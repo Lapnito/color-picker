@@ -26,7 +26,7 @@ Jedinou možností synchronizace, kterou stránka v obchodě jmenuje, je volitel
 
 ## Co stránka v obchodě neuvádí?
 
-- Minimální verze iOS a Androidu
+- Minimální verze Androidu a velikost: v použitých datech z veřejné stránky neuvedeny
 - Velikost ke stažení
 - Zda je pro synchronizaci s Google Drive potřeba účet
 - Počet jazyků v samotné aplikaci (známé jsou jen jazyky stránek v obchodech: 50 v App Store, 49 na Google Play)

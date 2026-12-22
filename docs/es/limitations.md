@@ -26,7 +26,7 @@ La única opción de sincronización que nombra la ficha es la sincronización o
 
 ## ¿Qué no indica la ficha de la tienda?
 
-- Las versiones mínimas de iOS y Android
+- Versión mínima de Android y tamaño: no indicados en los datos de la página pública usados aquí
 - El tamaño de descarga
 - Si hace falta una cuenta para la sincronización con Google Drive
 - El número de idiomas de la propia app (solo se conocen los idiomas de las fichas: 50 en el App Store, 49 en Google Play)

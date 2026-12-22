@@ -14,7 +14,7 @@ Yes. Color Picker: Photo & RAL is available on the App Store as of 2026-11-27.
 - Category: Utilities, secondary Graphics & Design
 - Age rating: 4+
 - In-app purchases: none
-- Minimum iOS version: not stated in the store listing data used here
+- Minimum iOS version: iOS 13.0+
 
 ## Is Color Picker: Photo & RAL on Google Play?
 

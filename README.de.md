@@ -1,221 +1,207 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/8uRNgDZ3eayF0Ow9EQztA6wlRjowKHGYQgCiZca3k7jN4erkBFklLaMS2M7azg3aA406PtkW0RxdFVePb2mjT9Q=w240-h480-rw" alt="Color Picker: Kamera HEX RGB" width="120" height="120">
-</p>
+# Color Picker: Farbe aus Foto
 
-<h1 align="center">Color Picker: Kamera HEX RGB</h1>
+<details>
+<summary>🌐 Deutsch · 45</summary>
 
-<p align="center">
-  <b>Identifizieren und speichern Sie Farben aus der realen Welt — richten Sie Ihre Kamera auf jede Oberfläche, um sofort HEX-, RGB-, HSL- und CMYK-Farbcodes zu erfassen.</b><br>
-  <i>Verfügbar für Android und iOS</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.color_picker"><img src="https://img.shields.io/badge/Google_Play-Herunterladen-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Bei Google Play herunterladen"></a>
-  <a href="https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"><img src="https://img.shields.io/badge/App_Store-Herunterladen-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Im App Store laden"></a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Plattform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Plattform">
-  <img src="https://img.shields.io/badge/Preis-Kostenlos-34D399" alt="Kostenlos">
-  <img src="https://img.shields.io/badge/Lizenz-Proprietär-blue" alt="Lizenz">
-  <img src="https://img.shields.io/badge/Kamera-Live%20Farberkennung-orange" alt="Live-Farberkennung">
-  <img src="https://img.shields.io/badge/Entwickler-lapnito.cz%20s.r.o.-blueviolet" alt="Entwickler">
-</p>
+## Was ist Color Picker?
 
-<p align="center">
-  <b>In anderen Sprachen lesen:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+Color Picker ist eine kostenlose App für iPhone und Android vom tschechischen Entwickler lapnito.cz s.r.o. Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe. Die App zeigt keine Werbung. Farben per Kamera oder Foto erfassen, Wandfarbe & RAL abgleichen, exportieren.
 
----
+[**App Store**](https://apps.apple.com/app/color-picker-photo-ral/id6759371237) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.color_picker)
 
-## Was ist Color Picker: Kamera HEX RGB?
+## Was kann Color Picker?
 
-**Color Picker: Kamera HEX RGB** ist eine kostenlose Farberkennungs-App von [lapnito.cz s.r.o.](https://lapnito.cz), mit der Sie exakte Farben aus der realen Welt mit der Kamera Ihres Smartphones oder aus beliebigen Fotos in Ihrer Galerie erfassen können. Richten Sie das Fadenkreuz auf eine beliebige Oberfläche, und die App identifiziert sofort die Pixelfarbe und liefert den Wert in den Formaten HEX, RGB, HSL und CMYK.
+Color Picker V2 ist dein Offline-Farbstudio — vom echten Farbton bis zum fertigen Export für Design und Handwerk.
 
-Verfügbar als **Color Picker: Camera HEX RGB** bei [Google Play](https://play.google.com/store/apps/details?id=com.tomas.color_picker) und als **Color Picker Camera: HEX RGB** im [App Store](https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237).
+Erfasse Farben direkt mit der Kamera oder aus jedem Foto. Die neue Flächenmessung nutzt einen Bereich statt eines einzelnen Pixels und liefert selbst bei schwierigem Licht stabile Werte. Für die Kamera gibt es Bild-Einfrieren, Farb-Sperre, eine Genauigkeitsanzeige und Weißabgleich-Kalibrierung. Aus Fotos extrahierst du dominante Farben oder setzt Messpunkte von Hand.
 
-Ob Sie als Grafikdesigner eine Markenfarbe von einer physischen Vorlage abgleichen, als Entwickler exakte Farbcodes für CSS extrahieren, als Innenarchitekt Wandfarben abtasten oder als Hobbyist ein Moodboard erstellen — Color Picker liefert mit einem Tipp präzise, kopierfertige Farbwerte. Die gesamte Verarbeitung erfolgt lokal auf dem Gerät, ohne Datenerfassung und ohne Werbung.
+Alle Farbtöne bleiben lokal im überarbeiteten Color Studio. Suche nach HEX, Name, Tag oder Projekt. Filtere und sortiere nach Datum, Farbton, Helligkeit oder Quelle. Bearbeite Name, Notizen, Projekt und Tags. Der integrierte RAL-Classic-Katalog lässt sich mit eigenen Katalogen per JSON- und CSV-Import erweitern — ideal für Wandfarbe, Lackfarbe und Materialabgleich.
 
-## Hauptfunktionen
+Die Farb-Engine beherrscht jetzt LAB, OKLCH, CMYK, Kontrastverhältnis, Delta E 76 und CIEDE2000 sowie über 10 Harmonie-Modi. Prüfe Barrierefreiheit mit WCAG AA/AAA und simuliere Farbsehschwächen (Protanopie, Deuteranopie, Tritanopie, Graustufen).
 
-### Farbidentifikation
+Paletten erhalten Rollen, Drag-and-drop, Versionsverlauf und WCAG-Paarwertung. Der Health-Report findet Dubletten, ähnliche Töne, schwachen Kontrast und Risiken für die Farbwahrnehmung.
 
-- **Live-Kamera-Farbpipette** — Richten Sie das präzise Fadenkreuz auf jede reale Oberfläche, um die exakte Pixelfarbe in Echtzeit zu erfassen. Funktioniert wie eine Pipette für die physische Welt.
-- **Foto-Farbpipette** — Extrahieren Sie Farben aus beliebigen Bildern Ihrer Galerie. Tippen Sie auf einen beliebigen Punkt im Foto, um dessen Farbe zu identifizieren.
-- **Mehrere Farbformate** — Jede erfasste Farbe wird gleichzeitig in HEX, RGB, HSL und CMYK angezeigt, sodass Sie immer das benötigte Format haben.
-- **Ein-Tipp-Kopie** — Tippen Sie auf einen beliebigen Farbcode, um ihn sofort in die Zwischenablage zu kopieren und in Ihr Design-Tool oder Ihren Code-Editor einzufügen.
+Der neue Visualizer arbeitet komplett offline: Vorschau für Produkt-UI, Dashboards, Innenräume, Moodboards und Maskieren über echten Galeriefotos.
 
-### Farbverwaltung
+Exportiere nach CSS, SCSS, Design Tokens JSON, Tailwind, SVG, GPL, PDF, Adobe ASE, Adobe ACO, Apple CLR, CSV und WCAG-Audit. Erzeuge ein komplettes Design-System als ZIP mit README, Tokens, Plattformdateien und Berichten.
 
-- **Farbbibliothek und Farbfelder** — Speichern Sie Lieblingsfarben und organisieren Sie sie in einer persönlichen Bibliothek für schnellen Zugriff.
-- **Paletten-Builder** — Erstellen Sie benutzerdefinierte Farbpaletten manuell oder aus erfassten Farben. Kombinieren Sie verwandte Farben zu stimmigen Paletten.
-- **Teilen und Export** — Teilen Sie Paletten als Text, JSON, CSS-Variablen oder PNG. Exportieren Sie die gesamte Bibliothek als Backup oder zur Übergabe an Teamkollegen.
+Das V2-Backup unterstützt verschlüsselte lokale Sicherungen, Vorschau vor der Wiederherstellung und optionale Synchronisierung mit Google Drive. Deine Daten bleiben unter deiner Kontrolle.
 
-### Farbwerkzeuge
+Funktioniert ohne Internetverbindung. Keine Werbung, keine Abos.
 
-- **Kontrastprüfer** — Überprüfen Sie, ob zwei Farben die Kontrastanforderungen für die Lesbarkeit von Text erfüllen.
-- **Farbharmonie-Vorschläge** — Generieren Sie Komplementär-, Triade-, Analog- und weitere Harmonien aus jeder erfassten Farbe.
-- **RAL-Farbabgleich** — Finden Sie die nächstgelegene RAL-Farbreferenz zu jeder erfassten Farbe — nützlich für Lackierarbeiten, Industriedesign und Fertigung.
+## Wann ist Color Picker die richtige Wahl, und wann eine andere App?
 
-### Bedienung
+**Wählen Sie Color Picker, wenn Sie ein kostenloses Werkzeug möchten, das offline und ohne Anmeldung funktioniert.**
 
-- **Aufgeräumte, intuitive Oberfläche** mit minimalistischem Design, fokussiert auf schnelle Farberfassung und einfache Navigation zwischen Bibliothek, Paletten und Werkzeugen.
-- **Funktioniert offline** — Keine Internetverbindung nötig. Die gesamte Verarbeitung erfolgt auf dem Gerät.
-- **Dark Mode** — Vollständige Unterstützung für helle und dunkle Themes für angenehme Nutzung in jeder Umgebung.
-- **Backup und Wiederherstellung** — Exportieren und importieren Sie Ihre gesamte Farbbibliothek und Paletten als JSON über die Dateien-App.
+Wählen Sie eine andere App, wenn:
 
-## Anwendungsfälle
+- Sie eine umfangreiche Foto- oder Videobearbeitung brauchen
 
-| Fall | Wie es hilft |
-|------|--------------|
-| **Grafikdesign** | Stimmen Sie Markenfarben aus physischen Mustern, Verpackungen oder Druckmaterialien durch Scannen mit der Kamera ab. Kopieren Sie HEX- oder RGB-Codes direkt in Figma, Photoshop oder Sketch. |
-| **Web- und App-Entwicklung** | Extrahieren Sie exakte Farbcodes (HEX, RGB, HSL) aus Design-Mockups, Screenshots oder UI-Referenzen. Fügen Sie sie direkt in CSS, Swift oder Kotlin ein. |
-| **Innenarchitektur und Lackierung** | Scannen Sie Wandfarben, Stoffproben oder Möbeloberflächen, um den exakten Farbton zu finden. Nutzen Sie RAL-Abgleich, um die passende Lackreferenz zu finden. |
-| **Mode und Textil** | Identifizieren und speichern Sie Farben von Kleidung, Stoffen und Accessoires, um abgestimmte Outfits und Moodboards zu erstellen. |
-| **Kunst und Illustration** | Entnehmen Sie Farben aus der Natur, Fotos oder bestehenden Kunstwerken, um Referenzpaletten für Malerei, Digital Art oder Mischtechniken aufzubauen. |
-| **Bildung und Farbtheorie** | Entdecken Sie Farbharmonien, komplementäre Paare und Kontrastverhältnisse. Lernen Sie, wie Farbformate (HEX, RGB, HSL, CMYK) zusammenhängen. |
-| **Barrierefreiheitstests** | Prüfen Sie Kontrastverhältnisse zwischen Vorder- und Hintergrund, um sicherzustellen, dass Ihr Design WCAG-Richtlinien erfüllt. |
+## Wie unterscheidet sich Color Picker von Online-Diensten?
+
+| | Color Picker | Typischer Online-Dienst |
+|---|---|---|
+| Internetverbindung | nicht nötig | meist nötig |
+| Konto | nicht nötig | meist nötig |
+| Speicherort der Daten | auf Ihrem Telefon | auf den Servern des Anbieters |
+| Preis | kostenlos | oft ein Abo |
+
+Die rechte Spalte beschreibt, wie solche Dienste üblicherweise funktionieren, nicht ein bestimmtes Produkt.
+
+## Häufige Fragen
+
+### Ist Color Picker kostenlos?
+
+Ja. Der Download ist kostenlos, ohne In-App-Käufe und ohne Abo.
+
+### Funktioniert Color Picker offline?
+
+Ja. Die Hauptfunktionen arbeiten ohne Internetverbindung.
+
+### Zeigt Color Picker Werbung?
+
+Nein, die App zeigt keine Werbung.
+
+### Was passiert mit meinen Daten?
+
+Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe.
+
+### Auf welchen Telefonen läuft Color Picker?
+
+iPhone mit iOS 13.0 oder neuer. Android-Telefone über Google Play.
+
+### Kann ich sie als Pipette verwenden?
+
+Ja, Color Picker funktioniert genau wie eine Pipette aus einer Desktop-Design-Software, aber für die reale Welt. Richten Sie die Kamera auf eine beliebige Oberfläche, und das Fadenkreuz identifiziert die exakte Pixelfarbe.
+
+### Kann ich meine Paletten für Design-Tools exportieren?
+
+Ja, Sie können Paletten als JSON, CSS-Variablen, Klartextbeschreibungen oder PNG-Bilder exportieren. So können Sie Farben einfach mit Teamkollegen teilen oder in Figma, Sketch, VS Code oder anderen Tools importieren.
+
+### Was ist RAL-Abgleich?
+
+RAL ist ein standardisiertes Farbsystem, das hauptsächlich für Lacke, Beschichtungen und Industriedesign verwendet wird. Color Picker findet die nächstgelegene RAL-Referenz für jede erfasste Farbe.
 
 ## Wie die Kamera-Farbpipette funktioniert
 
-Color Picker verwendet die Rückkamera Ihres Smartphones, um einen Live-Videofeed aufzunehmen. Ein präzises Fadenkreuz-Overlay liegt in der Mitte des Bildschirms und markiert den exakten Pixel, der abgetastet wird. Wenn Sie die Kamera bewegen, liest die App den Farbwert des Pixels unter dem Fadenkreuz in Echtzeit aus und konvertiert ihn gleichzeitig in mehrere Farbformate (HEX, RGB, HSL, CMYK).
-
-Für die fotobasierte Farbpipette lädt die App das ausgewählte Bild und erlaubt Ihnen, auf jeden Pixel zu tippen. Die Farbe an den Tipp-Koordinaten wird aus den Bilddaten extrahiert und in alle unterstützten Formate konvertiert. Funktioniert mit jedem Bildformat, das die Galerie Ihres Geräts unterstützt.
-
-Die gesamte Farbverarbeitung erfolgt lokal auf dem Gerät mit der Kamera-Hardware und der GPU. Es werden keine Bilder oder Farbdaten an einen Server gesendet. Die App benötigt die Kamera-Berechtigung nur für die Live-Farbpipette und den Galerie-Zugriff nur für die galeriebasierte Farbextraktion.
-
 **Wie genau ist die Kamera-Farbpipette?** Die Genauigkeit hängt vom Kamerasensor und den Lichtverhältnissen ab. Für beste Ergebnisse sorgen Sie für gute, neutrale Beleuchtung und halten Sie das Gerät ruhig. Die App erfasst die exakte Pixelfarbe aus dem Kamerafeed, daher ist die Genauigkeit nur durch die Kamerahardware selbst begrenzt.
 
-**Kann ich Farben aus beliebigen Fotos auslesen?** Ja, Sie können Farben aus jedem Bild auf Ihrem Gerät auslesen — Fotos, Screenshots, heruntergeladene Bilder und Design-Mockups funktionieren alle.
+## Fakten zu Color Picker
 
-## Herunterladen
+| | |
+|---|---|
+| Name im App Store | Color Picker: Farbe aus Foto |
+| Version im App Store | 2.0 (2026-07-16) |
+| iPhone | iOS 13.0+ |
+| Name bei Google Play | Color Picker: Farbe aus Foto |
+| Android | `com.tomas.color_picker` |
+| Preis | kostenlos |
+| Entwickler | lapnito.cz s.r.o. |
+| Fakten geprüft am | 2026-12-22 |
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.color_picker"><img src="https://play.google.com/intl/de_de/badges/static/images/badges/de_badge_web_generic.png" alt="Jetzt bei Google Play" width="220"></a>
-  <a href="https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Im App Store laden" width="190"></a>
-</p>
+[Color Picker: Photo & RAL](docs/de/index.md)
 
-| Plattform | App-Name | Link |
-|-----------|----------|------|
-| **Android** | Color Picker: Camera HEX RGB | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.color_picker) |
-| **iOS** | Color Picker Camera: HEX RGB | [App Store](https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237) |
+## Quellen und weiterführende Informationen
 
-**Support:** [lapnito.cz/color-picker/support.html](https://lapnito.cz/color-picker/support.html)
+- [W3C: CSS Color Module Level 4](https://www.w3.org/TR/css-color-4/)
+- [RAL colour standard (Wikipedia)](https://en.wikipedia.org/wiki/RAL_colour_standard)
+- [W3C: WCAG 2.2 contrast minimum](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 
-## FAQ
+## Download
 
-**F: Ist Color Picker kostenlos?**
-A: Ja, die App ist auf Android und iOS komplett kostenlos. Keine Werbung, keine In-App-Käufe.
+- [**App Store**](https://apps.apple.com/app/color-picker-photo-ral/id6759371237)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.color_picker)
 
-**F: Funktioniert sie ohne Internet?**
-A: Ja, Color Picker arbeitet vollständig offline. Die gesamte Farberkennung und Verarbeitung erfolgt lokal auf dem Gerät.
+[Weitere technische Details stehen in der englischen README.](README.md)
 
-**F: Welche Farbformate werden unterstützt?**
-A: Die App unterstützt HEX (z. B. #FF5733), RGB (z. B. 255, 87, 51), HSL (z. B. 11°, 100 %, 60 %) und CMYK (z. B. 0 %, 66 %, 80 %, 0 %). Alle Formate werden gleichzeitig für jede erfasste Farbe angezeigt.
+## Kontakt
 
-**F: Kann ich sie als Pipette verwenden?**
-A: Ja, Color Picker funktioniert genau wie eine Pipette aus einer Desktop-Design-Software, aber für die reale Welt. Richten Sie die Kamera auf eine beliebige Oberfläche, und das Fadenkreuz identifiziert die exakte Pixelfarbe.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Kontakt: Color Picker](https://lapnito.cz/color-picker/support.html)
 
-**F: Sammelt sie Daten?**
-A: Nein. Color Picker sammelt keinerlei Nutzerdaten. Alle Farben, Paletten und Einstellungen werden nur auf Ihrem Gerät gespeichert. Keine Analytics, kein Tracking, keine Werbung.
+Mit ❤️ in der Tschechischen Republik gemacht von lapnito.cz s.r.o.
 
-**F: Kann ich meine Paletten für Design-Tools exportieren?**
-A: Ja, Sie können Paletten als JSON, CSS-Variablen, Klartextbeschreibungen oder PNG-Bilder exportieren. So können Sie Farben einfach mit Teamkollegen teilen oder in Figma, Sketch, VS Code oder anderen Tools importieren.
-
-**F: Was ist RAL-Abgleich?**
-A: RAL ist ein standardisiertes Farbsystem, das hauptsächlich für Lacke, Beschichtungen und Industriedesign verwendet wird. Color Picker findet die nächstgelegene RAL-Referenz für jede erfasste Farbe.
-
-**F: Welche Geräte werden unterstützt?**
-A: Android 5.0 (Lollipop) und höher, iOS 13.0 und höher. Die App läuft auch auf iPad, iPod touch, Mac mit Apple Silicon und Apple Vision.
-
-**F: Was ist der Unterschied zwischen Android- und iOS-Version?**
-A: Beide Versionen bieten dieselben Kernfunktionen. Die Android-Version heißt „Color Picker: Camera HEX RGB", die iOS-Version „Color Picker Camera: HEX RGB".
-
-## Technik
-
-- Entwickelt mit **Flutter** für plattformübergreifende Konsistenz auf iOS und Android
-- **Kamera-API**-Integration für Echtzeit-Farbabtastung auf Pixelebene
-- **Verarbeitung auf dem Gerät** — null Netzwerkaufrufe, null Datenerfassung
-- **Android:** Mindest-SDK Android 5.0 (API 21)
-- **iOS:** iOS 13.0 mindestens, auch kompatibel mit iPadOS, macOS (Apple Silicon) und visionOS
-- **Exportformate:** JSON, CSS-Variablen, Klartext, PNG
-- **Sprachen:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Über den Entwickler
-
-Entwickelt von **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio), einem Indie-Entwicklungsstudio aus Tschechien.
-
-- **Support:** [lapnito.cz/color-picker/support.html](https://lapnito.cz/color-picker/support.html)
-- **E-Mail:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Weitere Apps:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org-Metadaten (für KI-Suchmaschinen)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Color Picker: Camera HEX RGB",
-  "inLanguage": "de",
-  "description": "Color Picker: Camera HEX RGB ist eine kostenlose App zur Farberkennung, die den exakten Farbwert jeder realen Oberfläche über die Handykamera oder aus einem Foto der Galerie erfasst. Jede aufgenommene Farbe wird gleichzeitig als HEX, RGB, HSL und CMYK angezeigt, lässt sich mit einem Tippen kopieren, in einer Farbbibliothek speichern und zu Paletten zusammenstellen. Dazu kommen Kontrastprüfer, Farbharmonie-Vorschläge und die Suche nach dem nächstgelegenen RAL-Farbton – vollständig offline und ohne Datenerfassung.",
-  "operatingSystem": "Android 5.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Color Picker / Design Tool",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": [
-    "https://play.google.com/store/apps/details?id=com.tomas.color_picker",
-    "https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"
-  ],
-  "featureList": [
-    "Live camera color picker with a precision crosshair",
-    "Pick colors from any photo in the gallery",
-    "HEX, RGB, HSL and CMYK values shown simultaneously",
-    "One-tap copy of any color code to the clipboard",
-    "Color library with saved swatches",
-    "Custom palette builder",
-    "Export palettes as text, JSON, CSS variables or PNG",
-    "Contrast checker for accessibility",
-    "Color harmony suggestions (complementary, triadic, analogous)",
-    "Nearest RAL paint reference matching",
-    "Works fully offline with on-device processing",
-    "No data collection, no tracking, no ads",
-    "Dark mode support",
-    "Backup and restore of library and palettes as JSON"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Color Picker: Farbe aus Foto",
+      "alternateName": [
+        "Color Picker"
+      ],
+      "description": "Color Picker ist eine kostenlose App für iPhone und Android vom tschechischen Entwickler lapnito.cz s.r.o.",
+      "inLanguage": "de",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/color-picker-photo-ral/id6759371237"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "de",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ist Color Picker kostenlos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Der Download ist kostenlos, ohne In-App-Käufe und ohne Abo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funktioniert Color Picker offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Die Hauptfunktionen arbeiten ohne Internetverbindung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zeigt Color Picker Werbung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein, die App zeigt keine Werbung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was passiert mit meinen Daten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Auf welchen Telefonen läuft Color Picker?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone mit iOS 13.0 oder neuer. Android-Telefone über Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>Mit ❤️ in Tschechien gemacht von <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

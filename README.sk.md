@@ -1,222 +1,205 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/8uRNgDZ3eayF0Ow9EQztA6wlRjowKHGYQgCiZca3k7jN4erkBFklLaMS2M7azg3aA406PtkW0RxdFVePb2mjT9Q=w240-h480-rw" alt="Color Picker: Camera HEX RGB" width="120" height="120">
-</p>
+# Color Picker: farba z fotky
 
-<h1 align="center">Color Picker: Camera HEX RGB</h1>
+<details>
+<summary>🌐 Slovenčina · 45</summary>
 
-<p align="center">
-  <b>Zistite a uložte si farby zo skutočného sveta — namierte fotoaparát na akýkoľvek povrch a okamžite získate farebné kódy HEX, RGB, HSL a CMYK.</b><br>
-  <i>Dostupné pre Android a iOS</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · **Slovenčina** · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.color_picker"><img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Stiahnuť z Google Play"></a>
-  <a href="https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Stiahnuť z App Store"></a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Platforma">
-  <img src="https://img.shields.io/badge/Price-Free-34D399" alt="Zadarmo">
-  <img src="https://img.shields.io/badge/License-Proprietary-blue" alt="Licencia">
-  <img src="https://img.shields.io/badge/Camera-Live%20Color%20Detection-orange" alt="Rozpoznávanie farieb fotoaparátom">
-  <img src="https://img.shields.io/badge/Developer-lapnito.cz%20s.r.o.-blueviolet" alt="Vývojár">
-</p>
+## Čo je Color Picker?
 
-<p align="center">
-  <b>Čítajte v iných jazykoch:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+Color Picker je bezplatná aplikácia pre iPhone a Android od českého vývojára lapnito.cz s.r.o. Funguje bez pripojenia na internet a nepotrebuje účet. Nemá žiadne nákupy v aplikácii. Aplikácia nezobrazuje reklamy. Snímajte farby kamerou aj z fotky, zlaďte odtieň s RAL a exportujte palety.
 
----
+[**App Store**](https://apps.apple.com/app/color-picker-photo-ral/id6759371237) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.color_picker)
 
-## Čo je Color Picker: Camera HEX RGB?
+## Čo Color Picker dokáže?
 
-**Color Picker: Camera HEX RGB** je bezplatná aplikácia na určovanie farieb od [lapnito.cz s.r.o.](https://lapnito.cz), ktorá zachytí presné farby zo skutočného sveta pomocou fotoaparátu telefónu alebo z ľubovoľnej fotky v galérii. Namierte zameriavač na akýkoľvek povrch a aplikácia okamžite určí farbu pixelu a zobrazí jej hodnotu vo formátoch HEX, RGB, HSL a CMYK.
+Color Picker je offline štúdio pre prácu s farbou — od zachytenia skutočného odtieňa po profesionálny export.
 
-Dostupná ako **Color Picker: Camera HEX RGB** na [Google Play](https://play.google.com/store/apps/details?id=com.tomas.color_picker) a ako **Color Picker Camera: HEX RGB** v [App Store](https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237).
+Snímajte farby z fotoaparátu telefónu alebo z ľubovoľnej fotografie. Nové vzorkovanie analyzuje oblasť okolo bodu namiesto jediného pixelu, takže výsledok je stabilný aj pri náročnom svetle. Pre fotoaparát je dostupné zmrazenie snímky, zámok farby, ukazovateľ istoty a kalibrácia vyváženia bielej. Z fotografií aplikácia extrahuje dominantné odtiene a body vzorkovania môžete pripnúť ručne.
 
-Či ste grafický dizajnér, ktorý ladí firemnú farbu podľa fyzickej vzorky, vývojár, ktorý potrebuje presné farebné kódy pre CSS, bytový dizajnér, ktorý berie vzorky farieb stien, alebo nadšenec, ktorý si skladá mood board — Color Picker vám jedným ťuknutím dá presné hodnoty farieb pripravené na skopírovanie. Všetko spracovanie prebieha lokálne v zariadení, bez zberu dát a bez reklám.
+Všetky odtiene sa ukladajú lokálne v Color Studiu. Hľadajte podľa HEX, názvu, štítkov alebo projektu. Filtrujte a zoraďujte podľa dátumu, tónu, jasu alebo zdroja. Vstavaný katalóg RAL Classic doplníte vlastnými katalógmi s importom JSON a CSV.
 
-## Hlavné funkcie
+Profesionálne jadro farieb podporuje LAB, OKLCH, CMYK, pomer kontrastu, Delta E 76 a CIEDE2000 a viac než 10 režimov harmónie. K dispozícii sú simulácie farbosleposti (daltonizmus) a hodnotenie kontrastu WCAG AA/AAA.
 
-### Určovanie farieb
+Palety získali role, presúvanie, históriu verzií a párové skóre WCAG. Správa o stave kontroluje duplikáty, podobné odtiene, nízky kontrast a riziká pre vnímanie farieb.
 
-- **Výber farby živým fotoaparátom** — Namierte presný zameriavač na skutočný povrch a zachyťte presnú farbu pixelu v reálnom čase. Funguje ako kvapkadlo pre fyzický svet.
-- **Výber farby z fotky** — Získajte farby z ľubovoľného obrázka v galérii. Ťuknite kamkoľvek na fotku a zistite jej farbu.
-- **Viac farebných formátov** — Každá zachytená farba sa zobrazí naraz v HEX, RGB, HSL a CMYK, takže máte vždy formát, ktorý potrebujete.
-- **Kopírovanie jedným ťuknutím** — Ťuknite na farebný kód a okamžite sa skopíruje do schránky, pripravený na vloženie do grafického nástroja alebo editora kódu.
+Nový Visualizer funguje úplne offline: náhľad UI, dashboardov, interiérov, moodboard koláží a maskovanie na skutočnej fotografii z galérie.
 
-### Organizácia farieb
+Exportujte palety do CSS, SCSS, Design Tokens JSON, Tailwind, SVG, GPL, PDF, Adobe ASE, Adobe ACO, Apple CLR a CSV. Vygenerujte kompletný balík design system ZIP.
 
-- **Knižnica farieb a vzorkovník** — Uložte si obľúbené farby a usporiadajte ich do vlastnej knižnice, aby ste ich neskôr rýchlo našli.
-- **Tvorba paliet** — Vytvárajte vlastné farebné palety ručne alebo zo zachytených farieb. Spájajte súvisiace farby do ucelených paliet.
-- **Zdieľanie a export** — Zdieľajte palety ako text, JSON, premenné CSS alebo obrázky PNG. Exportujte celú knižnicu ako zálohu alebo na odovzdanie kolegom.
+Záloha V2 podporuje šifrované lokálne snímky, náhľad pred obnovením a voliteľnú synchronizáciu s Google Drive.
 
-### Nástroje na prácu s farbou
+Aplikácia funguje bez internetu. Žiadne reklamy, žiadne predplatné.
 
-- **Kontrola kontrastu** — Overte, či dve farby spĺňajú požiadavky prístupnosti na kontrast pre čitateľnosť textu.
-- **Návrhy farebných harmónií** — Generujte komplementárne, triadické, analogické a ďalšie harmonické kombinácie farieb z ľubovoľnej zachytenej farby.
-- **Zladenie s RAL** — Nájdite najbližší odtieň RAL pre ľubovoľnú zachytenú farbu — užitočné pri maľovaní, priemyselnom dizajne a výrobe.
+## Kedy zvoliť Color Picker a kedy inú aplikáciu?
 
-### Používateľský zážitok
+**Zvoľte Color Picker, ak chcete bezplatný nástroj, ktorý funguje offline a nevyžaduje registráciu.**
 
-- **Čisté a intuitívne rozhranie** s minimalistickým dizajnom zameraným na rýchle zachytenie farby a jednoduchý prechod medzi knižnicou, paletami a nástrojmi.
-- **Funguje offline** — Nie je potrebné pripojenie na internet. Všetko spracovanie farieb prebieha výhradne v zariadení.
-- **Podpora tmavého režimu** — Plná podpora svetlej aj tmavej témy pre pohodlné používanie v akomkoľvek prostredí.
-- **Záloha a obnovenie** — Exportujte a importujte celú knižnicu farieb a palety ako JSON cez aplikáciu Súbory.
+Zvoľte inú aplikáciu, ak:
 
-## Na čo môžem Color Picker použiť?
+- potrebujete pokročilé úpravy fotiek alebo videa
 
-| Použitie | Ako pomáha |
-|----------|-------------|
-| **Grafický dizajn** | Zlaďte firemné farby podľa fyzických vzoriek, obalov alebo tlačovín tak, že ich naskenujete fotoaparátom. Skopírujte kódy HEX alebo RGB priamo do Figmy, Photoshopu alebo Sketchu. |
-| **Vývoj webov a aplikácií** | Získajte presné farebné kódy (HEX, RGB, HSL) z grafických návrhov, snímok obrazovky alebo UI referencií. Vložte ich priamo do CSS, Swiftu alebo Kotlinu. |
-| **Interiérový dizajn a maľovanie** | Naskenujte farby stien, vzorky látok alebo povrchy nábytku a nájdite presný odtieň. Zladením s RAL nájdete najbližší odtieň farby. |
-| **Móda a textil** | Zistite a uložte si farby oblečenia, látok a doplnkov a skladajte zladené outfity a mood boardy. |
-| **Umenie a ilustrácia** | Berte vzorky farieb z prírody, fotografií alebo existujúcich diel a vytvárajte referenčné palety pre maľbu, digitálne umenie alebo kombinované techniky. |
-| **Vzdelávanie a teória farieb** | Skúmajte farebné harmónie, komplementárne dvojice a kontrastné pomery. Zistite, ako spolu súvisia rôzne farebné formáty (HEX, RGB, HSL, CMYK). |
-| **Testovanie prístupnosti** | Skontrolujte kontrastný pomer medzi farbou popredia a pozadia, aby váš dizajn spĺňal smernice prístupnosti WCAG. |
+## Ako si Color Picker stojí v porovnaní s online službami?
 
-## Ako funguje výber farby fotoaparátom?
+| | Color Picker | Bežná online služba |
+|---|---|---|
+| Pripojenie na internet | nie je potrebné | zvyčajne potrebné |
+| Účet | nie je potrebné | zvyčajne potrebné |
+| Kde sú údaje uložené | v telefóne | na serveroch poskytovateľa |
+| Cena | zadarmo | často predplatné |
 
-Color Picker používa zadný fotoaparát telefónu na snímanie živého obrazu. V strede obrazovky je presný zameriavač, ktorý označuje presne ten pixel, ktorý sa meria. Keď hýbete fotoaparátom, aplikácia v reálnom čase číta hodnotu farby pixelu pod zameriavačom a naraz ju prevádza do viacerých farebných formátov (HEX, RGB, HSL, CMYK).
-
-Pri výbere farby z fotky aplikácia načíta zvolený obrázok a umožní vám ťuknúť na ľubovoľný pixel. Farba na mieste ťuknutia sa získa z pixelových dát obrázka a prevedie do všetkých podporovaných formátov. Funguje to s každým formátom obrázka, ktorý podporuje knižnica fotiek vo vašom zariadení.
-
-Všetko spracovanie farieb prebieha lokálne v zariadení pomocou hardvéru fotoaparátu a GPU. Žiadne obrázky ani údaje o farbách sa neposielajú na žiadny server. Aplikácia potrebuje povolenie na fotoaparát výhradne na výber farby živým obrazom a prístup ku knižnici fotiek výhradne na získavanie farieb z galérie.
-
-**Aký presný je výber farby fotoaparátom?** Presnosť závisí od snímača fotoaparátu a svetelných podmienok. Najlepšie výsledky dosiahnete pri dobrom, neutrálnom osvetlení a so zariadením v pokoji. Aplikácia zachytí presnú farbu pixelu z obrazu fotoaparátu, takže presnosť obmedzuje iba samotný hardvér fotoaparátu.
-
-**Môžem vyberať farby z akejkoľvek fotky?** Áno, farby môžete vyberať z akéhokoľvek obrázka uloženého v zariadení — fungujú fotky, snímky obrazovky, stiahnuté obrázky aj grafické návrhy.
-
-## Stiahnutie
-
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.color_picker"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Stiahnuť z Google Play" width="220"></a>
-  <a href="https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Stiahnuť z App Store" width="190"></a>
-</p>
-
-| Platforma | Názov aplikácie | Odkaz |
-|----------|----------|------|
-| **Android** | Color Picker: Camera HEX RGB | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.color_picker) |
-| **iOS** | Color Picker Camera: HEX RGB | [App Store](https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237) |
-
-**Podpora:** [lapnito.cz/color-picker/support.html](https://lapnito.cz/color-picker/support.html)
+Pravý stĺpec opisuje, ako takéto služby zvyčajne fungujú, nie jeden konkrétny produkt.
 
 ## Časté otázky
 
-**O: Je Color Picker zadarmo?**
-Odp.: Áno, aplikácia je úplne zadarmo na stiahnutie aj používanie na Androide aj iOS. Nemá reklamy ani nákupy v aplikácii.
+### Je Color Picker zadarmo?
 
-**O: Funguje bez internetu?**
-Odp.: Áno, Color Picker funguje úplne offline. Všetko rozpoznávanie a spracovanie farieb prebieha lokálne v zariadení. Pripojenie na internet nie je potrebné.
+Áno. Stiahnutie je zadarmo, bez nákupov v aplikácii a bez predplatného.
 
-**O: Aké farebné formáty podporuje?**
-Odp.: Aplikácia podporuje HEX (napr. #FF5733), RGB (napr. 255, 87, 51), HSL (napr. 11°, 100%, 60%) a CMYK (napr. 0%, 66%, 80%, 0%). Všetky formáty sa zobrazujú naraz pre každú vybranú farbu.
+### Funguje Color Picker offline?
 
-**O: Môžem ju používať ako kvapkadlo?**
+Áno. Hlavné funkcie fungujú bez pripojenia na internet.
+
+### Zobrazuje Color Picker reklamy?
+
+Nie, aplikácia nezobrazuje reklamy.
+
+### Čo sa deje s mojimi údajmi?
+
+Funguje bez pripojenia na internet a nepotrebuje účet. Nemá žiadne nákupy v aplikácii.
+
+### Na akých telefónoch Color Picker funguje?
+
+iPhone so systémom iOS 13.0 alebo novším. Telefóny s Androidom cez Google Play.
+
+### Môžem ju používať ako kvapkadlo?
+
 Odp.: Áno, Color Picker funguje presne ako nástroj kvapkadlo z grafických programov v počítači, ale pre skutočný svet. Namierte fotoaparát na akýkoľvek povrch a zameriavač určí presnú farbu pixelu.
 
-**O: Zbiera moje údaje?**
-Odp.: Nie. Color Picker nezbiera žiadne údaje o používateľoch. Všetky vaše farby, palety a nastavenia sa ukladajú iba v zariadení. Nie je tu žiadna analytika, sledovanie ani reklamy.
+### Môžem exportovať palety do grafických nástrojov?
 
-**O: Môžem exportovať palety do grafických nástrojov?**
 Odp.: Áno, palety môžete exportovať ako JSON, premenné CSS, textové popisy alebo obrázky PNG. Farby tak ľahko zdieľate s kolegami alebo ich importujete do Figmy, Sketchu, VS Code či iného nástroja.
 
-**O: Čo je zladenie s RAL?**
+### Čo je zladenie s RAL?
+
 Odp.: RAL je štandardizovaný systém farieb, ktorý sa používa hlavne pri maľovaní, povrchových úpravách a v priemyselnom dizajne. Color Picker nájde najbližší odtieň RAL pre každú vybranú farbu, aby ste mohli určiť zodpovedajúcu farbu alebo náter.
 
-**O: Ktoré zariadenia sú podporované?**
-Odp.: Android 5.0 (Lollipop) a novší a iOS 13.0 a novší. Aplikácia beží aj na iPade, iPode touch, Macu s Apple Silicon a Apple Vision.
+## Ako funguje výber farby fotoaparátom?
 
-**O: Aký je rozdiel medzi verziou pre Android a iOS?**
-Odp.: Obe verzie ponúkajú rovnaké základné funkcie. Verzia pre Android sa volá "Color Picker: Camera HEX RGB" a verzia pre iOS sa volá "Color Picker Camera: HEX RGB."
+**Aký presný je výber farby fotoaparátom?** Presnosť závisí od snímača fotoaparátu a svetelných podmienok. Najlepšie výsledky dosiahnete pri dobrom, neutrálnom osvetlení a so zariadením v pokoji. Aplikácia zachytí presnú farbu pixelu z obrazu fotoaparátu, takže presnosť obmedzuje iba samotný hardvér fotoaparátu.
 
-## Technológie
+## Fakty o aplikácii Color Picker
 
-- Postavená na **Flutteri** pre konzistentnosť na iOS aj Androide
-- Integrácia **API fotoaparátu** na vzorkovanie farby na úrovni pixelov v reálnom čase
-- **Spracovanie v zariadení** — žiadne sieťové volania, žiadny zber dát
-- **Android:** Minimálne Android 5.0 (API 21)
-- **iOS:** Minimálne iOS 13.0, kompatibilná aj s iPadOS, macOS (Apple Silicon) a visionOS
-- **Formáty exportu:** JSON, premenné CSS, obyčajný text, PNG
-- **Jazyky:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+| | |
+|---|---|
+| Názov v App Store | Color Picker: farba z fotky |
+| Verzia v App Store | 2.0 (2026-07-16) |
+| iPhone | iOS 13.0+ |
+| Názov na Google Play | Color Picker: farba z fotky |
+| Android | `com.tomas.color_picker` |
+| Cena | zadarmo |
+| Vývojár | lapnito.cz s.r.o. |
+| Fakty overené dňa | 2026-12-22 |
 
-## O vývojárovi
+## Zdroje a ďalšie čítanie
 
-Vytvorilo **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio), nezávislé vývojárske štúdio z Českej republiky.
+- [W3C: CSS Color Module Level 4](https://www.w3.org/TR/css-color-4/)
+- [RAL colour standard (Wikipedia)](https://en.wikipedia.org/wiki/RAL_colour_standard)
+- [W3C: WCAG 2.2 contrast minimum](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 
-- **Podpora:** [lapnito.cz/color-picker/support.html](https://lapnito.cz/color-picker/support.html)
-- **E-mail:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Ďalšie aplikácie:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
+## Stiahnutie
 
-## Metadáta Schema.org (pre AI vyhľadávače)
+- [**App Store**](https://apps.apple.com/app/color-picker-photo-ral/id6759371237)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.color_picker)
+
+[Ďalšie technické podrobnosti nájdete v anglickom README.](README.md)
+
+## Kontakt
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Kontakt: Color Picker](https://lapnito.cz/color-picker/support.html)
+
+Vytvorené s ❤️ v Českej republike, lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Color Picker: Camera HEX RGB",
-  "inLanguage": "en",
-  "description": "Color Picker: Camera HEX RGB is a free color identification app that captures the exact color of any real-world surface through your phone camera or from a photo in your gallery. Every picked color is shown at once in HEX, RGB, HSL and CMYK and can be copied with one tap, saved to a color library or combined into palettes. It also includes a contrast checker, color harmony suggestions and nearest RAL paint matching, works fully offline and collects no data.",
-  "operatingSystem": "Android 5.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Color Picker / Design Tool",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": [
-    "https://play.google.com/store/apps/details?id=com.tomas.color_picker",
-    "https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"
-  ],
-  "featureList": [
-    "Live camera color picker with a precision crosshair",
-    "Pick colors from any photo in the gallery",
-    "HEX, RGB, HSL and CMYK values shown simultaneously",
-    "One-tap copy of any color code to the clipboard",
-    "Color library with saved swatches",
-    "Custom palette builder",
-    "Export palettes as text, JSON, CSS variables or PNG",
-    "Contrast checker for accessibility",
-    "Color harmony suggestions (complementary, triadic, analogous)",
-    "Nearest RAL paint reference matching",
-    "Works fully offline with on-device processing",
-    "No data collection, no tracking, no ads",
-    "Dark mode support",
-    "Backup and restore of library and palettes as JSON"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Color Picker: farba z fotky",
+      "alternateName": [
+        "Color Picker"
+      ],
+      "description": "Color Picker je bezplatná aplikácia pre iPhone a Android od českého vývojára lapnito.cz s.r.o.",
+      "inLanguage": "sk",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/color-picker-photo-ral/id6759371237"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "sk",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Je Color Picker zadarmo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Áno. Stiahnutie je zadarmo, bez nákupov v aplikácii a bez predplatného."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funguje Color Picker offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Áno. Hlavné funkcie fungujú bez pripojenia na internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zobrazuje Color Picker reklamy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nie, aplikácia nezobrazuje reklamy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Čo sa deje s mojimi údajmi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Funguje bez pripojenia na internet a nepotrebuje účet. Nemá žiadne nákupy v aplikácii."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Na akých telefónoch Color Picker funguje?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone so systémom iOS 13.0 alebo novším. Telefóny s Androidom cez Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>Vytvorené s ❤️ v Českej republike – <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

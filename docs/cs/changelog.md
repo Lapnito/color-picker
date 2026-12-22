@@ -18,11 +18,27 @@ Verze 2.0 je aktuální verze Color Picker: Photo & RAL v App Store. Verze byla 
 
 Text novinek z obchodu je tu k dispozici jen zčásti. Exportovaný text končí uprostřed druhé položky (první položka popisuje přesné snímání fotoaparátem s měřením plochy, stabilizací a ukazatelem spolehlivosti, zmrazení záběru, zamknutí barvy a kalibraci vyvážení bílé):
 
-> What's new in Version 2.0:
+> Novinky ve verzi 2.0:
 >
-> Precise camera capture with area-sampling, stabilization, and a confidence indicator. Freeze the frame, lock a color, and calibrate white balance.
+> - Přesné snímání barvy z fotoaparátu díky průměrování oblasti, stabilizaci a ukazateli jistoty. Zmrazení snímku, zámek barvy a kalibrace vyvážení bílé.
 >
-> Smarter photo pickin (text v exportu useknutý)
+> - Lepší výběr barvy z fotografií: nastavitelný poloměr vzorku, extrakce dominantních odstínů offline a ruční body.
+>
+> - Nové jádro barev: LAB, OKLCH, CMYK, kontrast, Delta E, simulace barvosleposti a více než 10 režimů harmonie.
+>
+> - Přepracovaná knihovna s rozhraním Color Studio. Vyhledávání, filtrování podle projektů a štítků, úprava metadat.
+>
+> - Palety s rolemi, přetahováním, historií verzí, párovým skóre WCAG a zprávou o stavu.
+>
+> - Offline Visualizer: náhled UI, dashboardů, interiérů, moodboard a maskování na fotografiích s exportem PNG.
+>
+> - Záložka Katalogy: RAL Classic, uživatelské katalogy, import JSON a CSV.
+>
+> - Profesionální exporty: CSS, SCSS, Design Tokens, Tailwind, SVG, GPL, PDF, Adobe ASE, ACO, Apple CLR, CSV a kompletní design system ZIP.
+>
+> - Záloha V2: šifrované snímky, náhled před obnovením a volitelný Google Drive.
+>
+> - Opraveno 71 chyb, vylepšena stabilita a vzhled světlého motivu.
 
 Propagační text k 2.0 zní: "The all-new Color Picker V2: a pro color studio in your pocket. Match paint from a photo, check WCAG contrast, build palettes, and export design tokens. No ads." (zcela nový Color Picker V2: profesionální barevné studio v kapse; najdi odpovídající barvu podle fotky, zkontroluj kontrast WCAG, sestav palety a exportuj design tokeny; bez reklam).
 

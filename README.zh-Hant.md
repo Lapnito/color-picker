@@ -1,222 +1,201 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/8uRNgDZ3eayF0Ow9EQztA6wlRjowKHGYQgCiZca3k7jN4erkBFklLaMS2M7azg3aA406PtkW0RxdFVePb2mjT9Q=w240-h480-rw" alt="Color Picker: Camera HEX RGB" width="120" height="120">
-</p>
+# Color Picker：照片取色辨識
 
-<h1 align="center">Color Picker: Camera HEX RGB</h1>
+<details>
+<summary>🌐 繁體中文 · 45</summary>
 
-<p align="center">
-  <b>辨識並儲存真實世界的顏色——將相機對準任何表面，立即取得 HEX、RGB、HSL 與 CMYK 色碼。</b><br>
-  <i>支援 Android 與 iOS</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · **繁體中文**
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.color_picker"><img src="https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="在 Google Play 下載"></a>
-  <a href="https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="在 App Store 下載"></a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="平台">
-  <img src="https://img.shields.io/badge/Price-Free-34D399" alt="免費">
-  <img src="https://img.shields.io/badge/License-Proprietary-blue" alt="授權">
-  <img src="https://img.shields.io/badge/Camera-Live%20Color%20Detection-orange" alt="相機即時取色">
-  <img src="https://img.shields.io/badge/Developer-lapnito.cz%20s.r.o.-blueviolet" alt="開發者">
-</p>
+## Color Picker 是什麼？
 
-<p align="center">
-  <b>閱讀其他語言版本：</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+Color Picker 是捷克開發商 lapnito.cz s.r.o. 推出的 iPhone 和 Android 免費應用程式。不必連上網際網路就能使用，也不需要帳號。沒有應用程式內購買。應用程式不顯示廣告。用相機或照片取色，比對油漆與RAL色票，建立配色並匯出。離線、無廣告。
 
----
+[**App Store**](https://apps.apple.com/app/color-picker-photo-ral/id6759371237) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.color_picker)
 
-## Color Picker: Camera HEX RGB 是什麼？
+## Color Picker 能做什麼？
 
-**Color Picker: Camera HEX RGB** 是由 [lapnito.cz s.r.o.](https://lapnito.cz) 開發的免費取色辨識 App，可透過手機相機或相簿中的任何照片，擷取真實世界的精確顏色。將十字準星對準任何表面，App 會立即辨識該像素的顏色，並以 HEX、RGB、HSL 與 CMYK 格式顯示色值。
+Color Picker V2 是一款完全離線的色彩工作室，從擷取真實顏色到專業匯出，一次到位。
 
-在 [Google Play](https://play.google.com/store/apps/details?id=com.tomas.color_picker) 上的名稱為 **Color Picker: Camera HEX RGB**，在 [App Store](https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237) 上的名稱為 **Color Picker Camera: HEX RGB**。
+【拍照與相機取色】用手機相機或相簿照片取色。全新取樣讀取取色點周圍的一小塊區域而非單一像素，即使在複雜光線下也更穩定。相機支援畫面凍結、顏色鎖定、信心指示與白平衡校準；照片可離線擷取主色調並手動固定取樣點。裝修看牆面、買油漆對色、找面料布料顏色都輕鬆搞定。
 
-無論你是要從實體樣品比對品牌色的平面設計師、需要為 CSS 取得精確色碼的開發者、為牆面油漆取樣的室內設計師，還是正在製作情緒板的愛好者——Color Picker 都能一鍵提供精確、可直接複製的色值。所有處理都在你的裝置上完成，不蒐集任何資料，也沒有廣告。
+【顏色庫與色票】所有顏色本機儲存於重新設計的色彩工作室。可依 HEX、名稱、標籤或專案搜尋，依日期、色相、明度或來源篩選排序，隨時編輯備註與標籤。內建 RAL Classic 色票，並可透過 JSON、CSV 匯入各大油漆品牌等自訂色卡，亦收錄日系和色與莫蘭迪色系。
 
-## Color Picker 有哪些主要功能？
+【專業色彩引擎】支援 LAB、OKLCH、CMYK、對比度、Delta E 76 與 CIEDE2000，提供 10 多種和諧配色模式（互補、類似、三角、分裂互補、四色等）。內建 WCAG AA/AAA 對比度檢測與色盲模擬，讓配色更無障礙。
 
-### 顏色辨識
+【調色盤管理】配色方案支援角色標籤、拖曳排序與版本紀錄，並提供 WCAG 配對評分；健康報告會自動檢查重複色、相近色、低對比與色覺風險，助你打造禁得起檢視的方案。
 
-- **相機即時取色** — 將精準的十字準星對準任何真實表面，即時擷取精確的像素顏色。就像真實世界的滴管工具。
-- **照片取色** — 從相簿中的任何圖片擷取顏色。點一下照片上的任何位置，即可辨識該處顏色。
-- **多種色彩格式** — 每個擷取的顏色都會同時以 HEX、RGB、HSL 與 CMYK 顯示，隨時都有你需要的格式。
-- **一鍵複製** — 點一下任何色碼即可複製到剪貼簿，直接貼到設計工具或程式碼編輯器。
+【離線視覺預覽】在真實照片上預覽介面、儀表板、室內空間、情緒板並進行遮罩上色，全程離線完成，可匯出 PNG。
 
-### 顏色管理
+【專業匯出】一鍵匯出 CSS、SCSS、Design Tokens JSON、Tailwind、、SVG、GPL、PDF、Adobe ASE、Adobe ACO、Apple CLR、CSV，並可產生完整設計系統 ZIP。
 
-- **顏色庫與色票** — 儲存喜愛的顏色，整理成個人顏色庫，方便日後快速查閱。
-- **調色盤製作** — 手動或從已取的顏色建立自訂調色盤，將相關顏色組合成協調的配色方案。
-- **分享與匯出** — 將調色盤以文字、JSON、CSS 變數或 PNG 圖片分享。匯出完整顏色庫，用於備份或交給團隊成員。
+【安全備份】加密本機快照、還原前預覽，並可選擇同步至 Google Drive 私密資料夾，資料始終由你掌控。
 
-### 色彩工具
+無需連線，無廣告，無訂閱。
 
-- **對比度檢測** — 確認兩個顏色是否符合文字可讀性的無障礙對比度要求。
-- **和諧配色建議** — 從任何已取顏色產生互補、三角、類似等和諧配色組合。
-- **RAL 色票比對** — 為任何擷取的顏色找出最接近的 RAL 油漆色號——適用於油漆、工業設計與製造。
+## 什麼時候選擇 Color Picker，什麼時候選擇其他應用程式？
 
-### 使用體驗
+**如果你想要一款可離線使用、免註冊的免費工具，請選擇 Color Picker。**
 
-- **簡潔直覺的介面**，極簡設計專注於快速取色，並可在顏色庫、調色盤與工具之間輕鬆切換。
-- **離線可用** — 不需要網路連線。所有色彩處理完全在你的裝置上完成。
-- **支援深色模式** — 完整支援淺色與深色主題，任何環境都能舒適使用。
-- **備份與還原** — 透過「檔案」App 以 JSON 匯出與匯入完整的顏色庫和調色盤。
+以下情況請選擇其他應用程式：
 
-## 誰適合使用 Color Picker？可以用在哪些地方？
+- 你需要進階的相片或影片編輯
 
-| 使用情境 | 如何幫助你 |
-|----------|-------------|
-| **平面設計** | 用相機掃描實體樣品、包裝或印刷品，比對品牌色。將 HEX 或 RGB 色碼直接複製到 Figma、Photoshop 或 Sketch。 |
-| **網頁與 App 開發** | 從設計稿、螢幕截圖或 UI 參考中取得精確色碼（HEX、RGB、HSL），直接貼到 CSS、Swift 或 Kotlin。 |
-| **室內設計與油漆** | 掃描牆面顏色、布料樣本或家具表面，找出精確色調。使用 RAL 比對找出最接近的油漆色號。 |
-| **服裝與紡織** | 辨識並儲存衣服、布料與配件的顏色，搭配協調的穿搭與情緒板。 |
-| **藝術與插畫** | 從大自然、照片或現有作品中取色，為繪畫、數位藝術或複合媒材建立參考調色盤。 |
-| **教育與色彩理論** | 探索和諧配色、互補色組合與對比度，了解不同色彩格式（HEX、RGB、HSL、CMYK）之間的關係。 |
-| **無障礙檢測** | 檢查前景色與背景色之間的對比度，確保設計符合 WCAG 無障礙指引。 |
+## Color Picker 與線上服務有什麼不同？
 
-## 用相機取色是怎麼運作的？
+| | Color Picker | 常見的線上服務 |
+|---|---|---|
+| 網際網路連線 | 不需要 | 通常需要 |
+| 帳號 | 不需要 | 通常需要 |
+| 資料儲存位置 | 在你的手機上 | 在服務商的伺服器上 |
+| 價格 | 免費 | 往往需要訂閱 |
 
-Color Picker 使用手機的後置相機擷取即時影像。螢幕中央有一個精準的十字準星，標示正在取樣的像素。當你移動相機時，App 會即時讀取準星下方像素的色值，並同時轉換成多種色彩格式（HEX、RGB、HSL、CMYK）。
-
-照片取色時，App 會載入所選圖片，讓你點選任何像素。點選位置的顏色會從圖片的像素資料中擷取，並轉換成所有支援的格式。只要是裝置相簿支援的圖片格式都能使用。
-
-所有色彩處理都利用相機硬體與 GPU 在你的裝置上完成，不會將任何圖片或色彩資料傳送到伺服器。App 需要相機權限僅用於即時取色，需要相簿存取權限僅用於從相簿取色。
-
-**相機取色有多準確？** 準確度取決於你的相機感光元件與光線條件。為獲得最佳結果，請確保光線充足且色溫中性，並穩定握持裝置。App 會從相機畫面擷取精確的像素顏色，因此準確度只受相機硬體本身限制。
-
-**可以從任何照片取色嗎？** 可以，你能從裝置中儲存的任何圖片取色——照片、螢幕截圖、下載的圖片和設計稿都可以。
-
-## 在哪裡下載 Color Picker？
-
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.color_picker"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="立即在 Google Play 下載" width="220"></a>
-  <a href="https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="在 App Store 下載" width="190"></a>
-</p>
-
-| 平台 | App 名稱 | 連結 |
-|----------|----------|------|
-| **Android** | Color Picker: Camera HEX RGB | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.color_picker) |
-| **iOS** | Color Picker Camera: HEX RGB | [App Store](https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237) |
-
-**客服支援：** [lapnito.cz/color-picker/support.html](https://lapnito.cz/color-picker/support.html)
+右欄描述這類服務通常的運作方式，並非指某一款特定產品。
 
 ## 常見問題
 
-**問：Color Picker 是免費的嗎？**
-答：是的，這款 App 在 Android 與 iOS 上都可完全免費下載與使用，沒有廣告，也沒有 App 內購買。
+### Color Picker 免費嗎？
 
-**問：沒有網路也能用嗎？**
-答：可以，Color Picker 完全離線運作。所有顏色辨識與處理都在你的裝置上完成，不需要網路連線。
+是的。下載免費，沒有應用程式內購買，也沒有訂閱。
 
-**問：支援哪些色彩格式？**
-答：App 支援 HEX（例如 #FF5733）、RGB（例如 255, 87, 51）、HSL（例如 11°, 100%, 60%）與 CMYK（例如 0%, 66%, 80%, 0%）。每個取得的顏色都會同時顯示所有格式。
+### Color Picker 可以離線使用嗎？
 
-**問：可以當作滴管工具使用嗎？**
-答：可以，Color Picker 的用法就像桌面設計軟體中的滴管工具，只是用於真實世界。將相機對準任何表面，十字準星就會辨識出精確的像素顏色。
+可以。主要功能不必連上網際網路就能使用。
 
-**問：會蒐集我的資料嗎？**
-答：不會。Color Picker 不蒐集任何使用者資料。你的所有顏色、調色盤與設定都只儲存在你的裝置上。沒有分析、沒有追蹤、沒有廣告。
+### Color Picker 有廣告嗎？
 
-**問：可以匯出調色盤用在設計工具中嗎？**
-答：可以，你可以將調色盤匯出為 JSON、CSS 變數、文字說明或 PNG 圖片，方便與團隊成員分享顏色，或匯入 Figma、Sketch、VS Code 或其他任何工具。
+沒有，應用程式不顯示廣告。
 
-**問：什麼是 RAL 比對？**
-答：RAL 是一套標準化色彩系統，主要用於油漆、塗料與工業設計。Color Picker 會為任何取得的顏色找出最接近的 RAL 色號，讓你找到相符的油漆或塗料。
+### 我的資料會怎樣？
 
-**問：支援哪些裝置？**
-答：Android 5.0（Lollipop）以上，以及 iOS 13.0 以上。App 也可在 iPad、iPod touch、搭載 Apple Silicon 的 Mac 與 Apple Vision 上執行。
+不必連上網際網路就能使用，也不需要帳號。沒有應用程式內購買。
 
-**問：Android 版與 iOS 版有什麼不同？**
-答：兩個版本提供相同的核心功能。Android 版名稱為「Color Picker: Camera HEX RGB」，iOS 版名稱為「Color Picker Camera: HEX RGB」。
+### Color Picker 支援哪些手機？
 
-## Color Picker 使用了哪些技術？
+執行 iOS 13.0 或更新版本的 iPhone。透過 Google Play 安裝的 Android 手機。
 
-- 以 **Flutter** 開發，確保 iOS 與 Android 體驗一致
-- 整合 **Camera API**，進行即時像素級取色
-- **裝置端處理** — 零網路連線、零資料蒐集
-- **Android：** 最低 SDK 為 Android 5.0（API 21）
-- **iOS：** 最低 iOS 13.0，亦相容 iPadOS、macOS（Apple Silicon）與 visionOS
-- **匯出格式：** JSON、CSS 變數、純文字、PNG
-- **語言：** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+### 可以當作滴管工具使用嗎？
 
-## 關於開發者
+可以，Color Picker 的用法就像桌面設計軟體中的滴管工具，只是用於真實世界。將相機對準任何表面，十字準星就會辨識出精確的像素顏色。
 
-由 **[lapnito.cz s.r.o.](https://lapnito.cz)**（Lapnito Development Studio）開發，這是一家位於捷克共和國的獨立開發工作室。
+### 可以匯出調色盤用在設計工具中嗎？
 
-- **客服支援：** [lapnito.cz/color-picker/support.html](https://lapnito.cz/color-picker/support.html)
-- **電子郵件：** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **更多 App：** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
+可以，你可以將調色盤匯出為 JSON、CSS 變數、文字說明或 PNG 圖片，方便與團隊成員分享顏色，或匯入 Figma、Sketch、VS Code 或其他任何工具。
 
-## Schema.org 中繼資料（供 AI 搜尋引擎使用）
+### 什麼是 RAL 比對？
+
+RAL 是一套標準化色彩系統，主要用於油漆、塗料與工業設計。Color Picker 會為任何取得的顏色找出最接近的 RAL 色號，讓你找到相符的油漆或塗料。
+
+## Color Picker 基本資訊
+
+| | |
+|---|---|
+| App Store 名稱 | Color Picker：照片取色辨識 |
+| App Store 版本 | 2.0 (2026-07-16) |
+| iPhone | iOS 13.0+ |
+| Google Play 名稱 | Color Picker：照片取色辨識 |
+| Android | `com.tomas.color_picker` |
+| 價格 | 免費 |
+| 開發商 | lapnito.cz s.r.o. |
+| 資訊查核日期 | 2026-12-22 |
+
+## 資料來源與延伸閱讀
+
+- [W3C: CSS Color Module Level 4](https://www.w3.org/TR/css-color-4/)
+- [RAL colour standard (Wikipedia)](https://en.wikipedia.org/wiki/RAL_colour_standard)
+- [W3C: WCAG 2.2 contrast minimum](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
+
+## 下載
+
+- [**App Store**](https://apps.apple.com/app/color-picker-photo-ral/id6759371237)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.color_picker)
+
+[更多技術細節請參閱英文版 README。](README.md)
+
+## 聯絡方式
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [聯絡方式: Color Picker](https://lapnito.cz/color-picker/support.html)
+
+由 lapnito.cz s.r.o. 在捷克用 ❤️ 製作
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Color Picker: Camera HEX RGB",
-  "inLanguage": "en",
-  "description": "Color Picker: Camera HEX RGB is a free color identification app that captures the exact color of any real-world surface through your phone camera or from a photo in your gallery. Every picked color is shown at once in HEX, RGB, HSL and CMYK and can be copied with one tap, saved to a color library or combined into palettes. It also includes a contrast checker, color harmony suggestions and nearest RAL paint matching, works fully offline and collects no data.",
-  "operatingSystem": "Android 5.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Color Picker / Design Tool",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": [
-    "https://play.google.com/store/apps/details?id=com.tomas.color_picker",
-    "https://apps.apple.com/us/app/color-picker-camera-hex-rgb/id6759371237"
-  ],
-  "featureList": [
-    "Live camera color picker with a precision crosshair",
-    "Pick colors from any photo in the gallery",
-    "HEX, RGB, HSL and CMYK values shown simultaneously",
-    "One-tap copy of any color code to the clipboard",
-    "Color library with saved swatches",
-    "Custom palette builder",
-    "Export palettes as text, JSON, CSS variables or PNG",
-    "Contrast checker for accessibility",
-    "Color harmony suggestions (complementary, triadic, analogous)",
-    "Nearest RAL paint reference matching",
-    "Works fully offline with on-device processing",
-    "No data collection, no tracking, no ads",
-    "Dark mode support",
-    "Backup and restore of library and palettes as JSON"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Color Picker：照片取色辨識",
+      "alternateName": [
+        "Color Picker"
+      ],
+      "description": "Color Picker 是捷克開發商 lapnito.cz s.r.o. 推出的 iPhone 和 Android 免費應用程式。",
+      "inLanguage": "zh-Hant",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/color-picker-photo-ral/id6759371237"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "zh-Hant",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Color Picker 免費嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "是的。下載免費，沒有應用程式內購買，也沒有訂閱。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Color Picker 可以離線使用嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。主要功能不必連上網際網路就能使用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Color Picker 有廣告嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "沒有，應用程式不顯示廣告。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我的資料會怎樣？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不必連上網際網路就能使用，也不需要帳號。沒有應用程式內購買。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Color Picker 支援哪些手機？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "執行 iOS 13.0 或更新版本的 iPhone。透過 Google Play 安裝的 Android 手機。"
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>由 <a href="https://lapnito.cz">lapnito.cz s.r.o.</a> 在捷克共和國用 ❤️ 打造</sub>
-</p>
+</details>

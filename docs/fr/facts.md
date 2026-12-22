@@ -16,7 +16,7 @@ Color Picker: Photo & RAL est un sélecteur de couleurs par appareil photo et pa
 | Version actuelle, App Store | 2.0 | Fiche App Store |
 | Version actuelle, Google Play | 2.0.1 (version de production "2.0.1 (3)") | Fiche Google Play |
 | Dernière mise à jour, Google Play | "Aug 6, 2026" (6 août 2026) | Page publique Google Play |
-| Système minimum | Non indiqué dans la fiche du store | Fiche App Store, page publique Google Play |
+| Système minimum | iOS 13.0+ | Fiche App Store, page publique Google Play |
 | Taille du téléchargement | Non indiquée dans la fiche du store | Page publique Google Play |
 | Achats intégrés | Aucun | Fiche App Store, page publique Google Play |
 | Abonnements | Aucun ("No subscriptions", sans abonnement) | Fiche App Store, fiche Google Play |
@@ -34,6 +34,6 @@ Color Picker: Photo & RAL est un sélecteur de couleurs par appareil photo et pa
 
 ## Quels faits ne figurent pas dans les données des stores ?
 
-Les données des stores utilisées pour cette page n'indiquent ni version minimale d'Android ou d'iOS, ni taille de téléchargement, ni montant de prix. Elles indiquent que l'app n'a ni achats intégrés, ni abonnement, ni publicité.
+Version minimale d'Android et taille : non indiquées dans les données de la page publique utilisées ici. Elles indiquent que l'app n'a ni achats intégrés, ni abonnement, ni publicité.
 
 Vérifié auprès des stores le 2026-11-27.

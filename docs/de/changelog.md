@@ -18,11 +18,27 @@ Version 2.0 ist die aktuelle App-Store-Version von Color Picker: Photo & RAL. Di
 
 Der Text zu den Neuerungen aus dem Store liegt hier nur teilweise vor. Der exportierte Text bricht mitten im zweiten Punkt ab (es geht um eine präzise Kameraaufnahme mit Flächenmessung, Stabilisierung und Zuverlässigkeitsanzeige, das Einfrieren des Bildes, das Fixieren einer Farbe und den Weißabgleich):
 
-> What's new in Version 2.0:
+> Neu in Version 2.0:
 >
-> Precise camera capture with area-sampling, stabilization, and a confidence indicator. Freeze the frame, lock a color, and calibrate white balance.
+> - Präzise Kamera-Erfassung dank Flächenmessung, Stabilisierung und Genauigkeitsanzeige. Mit Bild-Einfrieren, Farb-Sperre und Weißabgleich-Kalibrierung.
 >
-> Smarter photo pickin (Text im Export abgeschnitten)
+> - Verbesserte Farbauswahl aus Fotos: einstellbarer Messradius, Extraktion dominanter Farben offline und manuelle Messpunkte.
+>
+> - Neue Farb-Engine: LAB, OKLCH, CMYK, Kontrast, Delta E, Farbsehschwäche-Simulation und über 10 Harmonie-Modi mit RGB- und RYB-Farbkreis.
+>
+> - Komplett überarbeitete Bibliothek im Color-Studio-Design. Suche, Filter nach Projekt und Tag, Sortierung und Metadaten-Bearbeitung.
+>
+> - Paletten mit Rollen, Drag-and-drop, Versionsverlauf, WCAG-Paarwertung und Health-Report für Kontrast, Dubletten und Farbwahrnehmung.
+>
+> - Offline-Visualizer mit Vorschau für UI, Dashboards, Innenräume, Moodboards und Maskieren über echten Fotos, inklusive PNG-Export.
+>
+> - Katalog-Tab: RAL Classic, eigene Kataloge sowie JSON- und CSV-Import.
+>
+> - Profi-Exporte: CSS, SCSS, Design Tokens, Tailwind, SVG, GPL, PDF, Adobe ASE, Adobe ACO, Apple CLR, CSV-Audit und komplettes Design-System-ZIP.
+>
+> - V2-Backup: verschlüsselte lokale Sicherungen, Vorschau vor der Wiederherstellung, Health-Karte und optionales Google Drive.
+>
+> - 71 technische Punkte behoben, Stabilität und Darstellung im hellen Modus verbessert.
 
 Der Werbetext zu 2.0 lautet: "The all-new Color Picker V2: a pro color studio in your pocket. Match paint from a photo, check WCAG contrast, build palettes, and export design tokens. No ads." (der völlig neue Color Picker V2: ein professionelles Farbstudio für die Hosentasche; passende Wandfarbe aus einem Foto finden, WCAG-Kontrast prüfen, Paletten erstellen und Design Tokens exportieren; keine Werbung).
 

@@ -18,11 +18,27 @@ La version 2.0 est la version actuelle de Color Picker: Photo & RAL sur l'App St
 
 Le texte des nouveautés du store n'est disponible ici qu'en partie. Le texte exporté s'arrête au milieu du deuxième point (il parle d'une capture précise par l'appareil photo avec échantillonnage par zone, stabilisation et indicateur de fiabilité, du gel de l'image, du verrouillage d'une couleur et de l'étalonnage de la balance des blancs) :
 
-> What's new in Version 2.0:
+> Nouveautés de la version 2.0 :
 >
-> Precise camera capture with area-sampling, stabilization, and a confidence indicator. Freeze the frame, lock a color, and calibrate white balance.
+> - Capture caméra précise grâce à l'échantillonnage par zone, à la stabilisation et à l'indicateur de confiance. Gel de l'image, verrouillage de la teinte et balance des blancs.
 >
-> Smarter photo pickin (texte coupé dans l'export)
+> - Sélection améliorée depuis vos photos : rayon réglable, extraction des teintes dominantes hors ligne et points de mesure manuels.
+>
+> - Nouveau moteur de couleur : LAB, OKLCH, CMJN, Delta E, simulation du daltonisme et plus de 10 modes d'harmonie.
+>
+> - Contrôle du contraste WCAG AA/AAA pour des choix accessibles.
+>
+> - Bibliothèque repensée avec l'interface Color Studio : recherche, filtres par projet et étiquette, tri et édition des métadonnées.
+>
+> - Catalogues : RAL Classic, catalogues personnalisés et import JSON/CSV.
+>
+> - Visualizer hors ligne : aperçu d'interfaces, de décors intérieurs et de moodboards, masque sur photo réelle et export PNG.
+>
+> - Exports pro : CSS, SCSS, Design Tokens, Tailwind, SVG, GPL, PDF, Adobe ASE/ACO, Apple CLR et design system ZIP.
+>
+> - Sauvegardes chiffrées et Google Drive optionnel.
+>
+> - Idéal pour vos projets de rénovation d'hiver. Stabilité et thème clair améliorés.
 
 Le texte promotionnel de la 2.0 est : "The all-new Color Picker V2: a pro color studio in your pocket. Match paint from a photo, check WCAG contrast, build palettes, and export design tokens. No ads." (le tout nouveau Color Picker V2 : un studio couleur professionnel dans la poche ; trouver la peinture à partir d'une photo, vérifier le contraste WCAG, créer des palettes et exporter des design tokens ; sans publicité).
 

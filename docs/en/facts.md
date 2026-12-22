@@ -16,7 +16,7 @@ Color Picker: Photo & RAL is a camera and photo color picker by lapnito.cz s.r.o
 | Current version, App Store | 2.0 | App Store listing |
 | Current version, Google Play | 2.0.1 (production release "2.0.1 (3)") | Google Play listing |
 | Last update, Google Play | Aug 6, 2026 | Google Play public page |
-| Minimum OS | Not stated in the store listing | App Store listing, Google Play public page |
+| Minimum OS | iOS 13.0+ | App Store listing, Google Play public page |
 | Download size | Not stated in the store listing | Google Play public page |
 | In-app purchases | None | App Store listing, Google Play public page |
 | Subscriptions | None ("No subscriptions") | App Store listing, Google Play listing |
@@ -34,6 +34,6 @@ Color Picker: Photo & RAL is a camera and photo color picker by lapnito.cz s.r.o
 
 ## Which facts are not in the store data?
 
-The store data used for this page does not state a minimum Android or iOS version, a download size or a price figure. It states that the app has no in-app purchases, no subscriptions and no ads.
+Minimum Android version and size: not stated in the public page data used here. It states that the app has no in-app purchases, no subscriptions and no ads.
 
 Verified against the stores on 2026-11-27.
