@@ -26,7 +26,7 @@ Satu-satunya pilihan sinkronisasi yang disebut halaman toko adalah sinkronisasi 
 
 ## Apa yang tidak disebutkan di halaman toko?
 
-- Versi iOS dan Android minimum
+- Versi Android minimum dan ukuran: tidak disebutkan di data halaman publik yang dipakai di sini
 - Ukuran unduhan
 - Apakah sinkronisasi Google Drive memerlukan akun
 - Jumlah bahasa di dalam aplikasi (yang diketahui hanya bahasa halaman toko: 50 di App Store, 49 di Google Play)
