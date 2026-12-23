@@ -26,7 +26,7 @@ A única opção de sincronização que a página da loja cita é a sincronizaç
 
 ## O que a página da loja não informa?
 
-- As versões mínimas do iOS e do Android
+- Versão mínima do Android e tamanho: não informados nos dados da página pública usados aqui
 - O tamanho do download
 - Se é preciso uma conta para a sincronização com o Google Drive
 - O número de idiomas dentro do próprio app (só se conhecem os idiomas das páginas das lojas: 50 na App Store, 49 no Google Play)
