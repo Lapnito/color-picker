@@ -26,7 +26,7 @@ Color Picker: Photo & RAL의 카메라 측정값은 카메라 센서와 조명 �
 
 ## 스토어 등록 정보에 없는 내용은 무엇인가요?
 
-- 최소 iOS 및 Android 버전
+- 최소 Android 버전과 크기: 여기서 사용한 공개 페이지 데이터에 없음
 - 다운로드 크기
 - Google Drive 동기화에 계정이 필요한지 여부
 - 앱 자체의 지원 언어 수(알려진 것은 스토어 등록 정보 언어 수뿐: App Store 50개, Google Play 49개)
