@@ -26,7 +26,7 @@ De enige synchronisatie die de vermelding noemt, is de optionele synchronisatie 
 
 ## Wat staat er niet in de store-vermelding?
 
-- De minimale versies van iOS en Android
+- Minimale Android-versie en grootte: niet vermeld in de hier gebruikte gegevens van de openbare pagina
 - De downloadgrootte
 - Of er een account nodig is voor synchronisatie met Google Drive
 - Het aantal talen in de app zelf (alleen de talen van de store-vermeldingen zijn bekend: 50 in de App Store, 49 op Google Play)
