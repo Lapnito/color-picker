@@ -26,7 +26,7 @@ Jedyną opcją synchronizacji wymienioną w opisie jest opcjonalna synchronizacj
 
 ## Czego nie podano w opisie w sklepie?
 
-- Minimalnych wersji iOS i Androida
+- Minimalna wersja Androida i rozmiar: nie podano w użytych tu danych ze strony publicznej
 - Rozmiaru pobierania
 - Czy do synchronizacji z Google Drive potrzebne jest konto
 - Liczby języków w samej aplikacji (znane są tylko języki stron w sklepach: 50 w App Store, 49 w Google Play)
