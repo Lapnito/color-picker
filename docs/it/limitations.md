@@ -26,7 +26,7 @@ L'unica opzione di sincronizzazione citata nella scheda è la sincronizzazione f
 
 ## Cosa non indica la scheda dello store?
 
-- Le versioni minime di iOS e Android
+- Versione minima di Android e dimensione: non indicate nei dati della pagina pubblica usati qui
 - La dimensione del download
 - Se serve un account per la sincronizzazione con Google Drive
 - Il numero di lingue dentro l'app (si conoscono solo le lingue delle schede: 50 sull'App Store, 49 su Google Play)
