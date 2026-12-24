@@ -112,7 +112,7 @@ RAL is a standardized color system used primarily in painting, coatings, and ind
 | Developer | lapnito.cz s.r.o. |
 | Facts checked on | 2026-12-22 |
 
-More: [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt) · [Documentation](docs/en/index.md)
+More: [GitLab mirror](https://gitlab.com/lapnitocorp/color-picker-hex-rgb) · [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt) · [Documentation](docs/en/index.md)
 
 ## Sources and further reading
 
